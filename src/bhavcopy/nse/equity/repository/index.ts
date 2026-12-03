@@ -1,0 +1,1 @@
+export { nseEquityBhavcopyRepository } from './nseEquityBhavcopyRepository'
